@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T22:36:09Z",
+  "updated": "2026-12-08T22:43:49Z",
   "launcher": {
-    "build": "2026.12.08-4be5218",
-    "commit": "4be5218cda7f921beeb5dcfbc9fcc1743d4279af",
+    "build": "2026.12.08-2ee9984",
+    "commit": "2ee99843f8d277941183c6e38777781598be92f9",
     "exe": {
-      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-4be5218/DevPluginsLauncher.exe",
-      "sha256": "0756317c6db5d7257b11a883e1e9bcce96a041a3611a25d8ff0c3a51642f0ade",
-      "size": 32451584
+      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-2ee9984/DevPluginsLauncher.exe",
+      "sha256": "6a9cdefdce0fb88db2b8afdaf19b20eae8b0a291470b8ed0f0c0caec65d81702",
+      "size": 32517120
     },
     "exeGz": {
-      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-4be5218/DevPluginsLauncher.exe.gz",
-      "sha256": "ca331f1a7ded872a3d0409fefaf6f40ed84c6dc63d8eb9db3291f6c369c7037a",
-      "size": 14231662
+      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-2ee9984/DevPluginsLauncher.exe.gz",
+      "sha256": "a4cbe8367f6ba389867f7d9323b134dac3c59bd2d1a1f21dfb49bc92263aa8a3",
+      "size": 14247646
     }
   },
   "plugins": [
