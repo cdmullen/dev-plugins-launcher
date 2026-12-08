@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T18:12:09Z",
+  "updated": "2026-12-08T18:44:36Z",
   "launcher": {
     "build": "2026.12.08-e4e6889",
     "commit": "e4e68895f64bce22a153ce48f3506ab87bfb8146",
@@ -52,21 +52,21 @@
     },
     {
       "id": "mixology-batches",
-      "name": "Mixology Batches",
+      "name": "Mastering Mixology Helper",
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.08-a8f80dc",
-      "commit": "a8f80dc98862d1d53813463c2618e12e8d3a2518",
-      "sharedAt": "2026-12-08T16:00:19Z",
-      "notes": "First shared build.",
+      "build": "2026.12.08-9c7a642",
+      "commit": "9c7a642bb533be0a2622e1e5f4db895ebe04f1c9",
+      "sharedAt": "2026-12-08T18:44:31Z",
+      "notes": "Renamed to Mastering Mixology Helper. Your settings and saved potions carry over.",
       "classes": [
-        "com.mixologybatches.MixologyBatchesPlugin"
+        "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-a8f80dc/mixology-batches-2026.12.08-a8f80dc.jar",
-        "sha256": "dce4d2f42b548c206dd2c61028b597ee78b594d891ce3e828d6180bd362cadf1",
-        "size": 184402
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-9c7a642/mixology-batches-2026.12.08-9c7a642.jar",
+        "sha256": "4b3a781fa6f27fdce29174b13f425451cd4968f05bfeeaa07ea651cdd670c882",
+        "size": 187995
       }
     },
     {
