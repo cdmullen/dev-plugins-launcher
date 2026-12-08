@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T18:07:35Z",
+  "updated": "2026-12-08T18:12:09Z",
   "launcher": {
-    "build": "2026.12.08-620009c",
-    "commit": "620009ce177444d67911ba5f904260170bc8ddad",
+    "build": "2026.12.08-e4e6889",
+    "commit": "e4e68895f64bce22a153ce48f3506ab87bfb8146",
     "exe": {
-      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-620009c/DevPluginsLauncher.exe",
-      "sha256": "83f10675114ecb7625c2a36ec57294005d3f36d71896e4b3b285ecb575560cac",
-      "size": 32374784
+      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-e4e6889/DevPluginsLauncher.exe",
+      "sha256": "649ee546a1640a0ac7e59e630e268bfeb414c2a727c5e71d44d13125841a5300",
+      "size": 32381440
     }
   },
   "plugins": [
