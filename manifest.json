@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T17:29:08Z",
+  "updated": "2026-12-08T17:53:10Z",
   "launcher": {
     "build": "2026.12.08-d73096b",
     "commit": "d73096b60dcfd5ebf7aaa966c26ab57127f85c93",
@@ -67,6 +67,25 @@
         "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-a8f80dc/mixology-batches-2026.12.08-a8f80dc.jar",
         "sha256": "dce4d2f42b548c206dd2c61028b597ee78b594d891ce3e828d6180bd362cadf1",
         "size": 184402
+      }
+    },
+    {
+      "id": "mahogany-homes-helper",
+      "name": "Mahogany Homes Helper",
+      "description": "Guides Mahogany Homes contracts: furniture, doors, stairs, the homeowner and the way to the next contract",
+      "status": "testing",
+      "tickedByDefault": false,
+      "build": "2026.12.08-2f11119",
+      "commit": "2f11119e6840df5d29288282a953de9aacf1a346",
+      "sharedAt": "2026-12-08T17:53:05Z",
+      "notes": "New: Mahogany Homes Helper highlights contract furniture, the doors and stairs on the way, the homeowner when you're done, and Astral Contact and your teleport between contracts",
+      "classes": [
+        "com.mahoganyhomeshelper.MahoganyHomesHelperPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mahogany-homes-helper-2026.12.08-2f11119/mahogany-homes-helper-2026.12.08-2f11119.jar",
+        "sha256": "39b4014a0609787b63cb702b91b7d916b34b559ce7e143612ca26d8cea543ebf",
+        "size": 51541
       }
     }
   ]
