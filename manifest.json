@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "title": "Dev Plugins Launcher",
+  "updated": "2026-12-08T16:23:59Z",
+  "launcher": {
+    "build": "2026.12.08-d73096b",
+    "commit": "d73096b60dcfd5ebf7aaa966c26ab57127f85c93",
+    "exe": {
+      "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/launcher-2026.12.08-d73096b/DevPluginsLauncher.exe",
+      "sha256": "ff8c64a0759dce1807c721145de7093e5f39c9045107d68d8d36c9da35bf96a1",
+      "size": 32327680
+    }
+  },
+  "plugins": [
+    {
+      "id": "steady-overheads",
+      "name": "Steady Overheads",
+      "description": "Keeps overhead health bars, the prayer bar and your own overheads still while characters animate",
+      "status": "testing",
+      "tickedByDefault": true,
+      "build": "2026.12.08-e592c76",
+      "commit": "e592c7631d0a50b6d5aade80079aa3fb25fee837",
+      "sharedAt": "2026-12-08T16:00:14Z",
+      "notes": "First shared build.",
+      "classes": [
+        "com.steadyoverheads.SteadyOverheadsPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/steady-overheads-2026.12.08-e592c76/steady-overheads-2026.12.08-e592c76.jar",
+        "sha256": "3d8319f0d1615812d718db1ebe03569df5b5ac697b6b26fcf0ca6a39c7b41429",
+        "size": 69946
+      }
+    },
+    {
+      "id": "gauntlet-helper",
+      "name": "Gauntlet Helper",
+      "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
+      "status": "testing",
+      "tickedByDefault": false,
+      "build": "2026.12.08-530652f",
+      "commit": "530652f37cef1de654971333f37a2374a33591f4",
+      "sharedAt": "2026-12-08T16:00:15Z",
+      "notes": "First shared build.",
+      "classes": [
+        "com.gauntlethelper.GauntletHelperPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.08-530652f/gauntlet-helper-2026.12.08-530652f.jar",
+        "sha256": "843cbcfada095262307be067f80b8a2ccadbc63132d8540be517c68e4dd3f41d",
+        "size": 1093809
+      }
+    },
+    {
+      "id": "mixology-batches",
+      "name": "Mixology Batches",
+      "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
+      "status": "testing",
+      "tickedByDefault": false,
+      "build": "2026.12.08-a8f80dc",
+      "commit": "a8f80dc98862d1d53813463c2618e12e8d3a2518",
+      "sharedAt": "2026-12-08T16:00:19Z",
+      "notes": "First shared build.",
+      "classes": [
+        "com.mixologybatches.MixologyBatchesPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-a8f80dc/mixology-batches-2026.12.08-a8f80dc.jar",
+        "sha256": "dce4d2f42b548c206dd2c61028b597ee78b594d891ce3e828d6180bd362cadf1",
+        "size": 184402
+      }
+    }
+  ]
+}
