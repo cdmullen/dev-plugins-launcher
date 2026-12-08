@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T19:22:58Z",
+  "updated": "2026-12-08T21:43:57Z",
   "launcher": {
     "build": "2026.12.08-9ddc9fe",
     "commit": "9ddc9feb3f8d83fdbdd03eea0901cc149ac5b567",
@@ -61,17 +61,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.08-9c7a642",
-      "commit": "9c7a642bb533be0a2622e1e5f4db895ebe04f1c9",
-      "sharedAt": "2026-12-08T18:44:31Z",
-      "notes": "Renamed to Mastering Mixology Helper. Your settings and saved potions carry over.",
+      "build": "2026.12.08-e8faa15",
+      "commit": "e8faa150e9e2e713eb830acee4a9d10c93b80271",
+      "sharedAt": "2026-12-08T21:43:52Z",
+      "notes": "Removed three rarely useful settings: Use current orders, Brew current orders and Station on hover. Finished potions still show their station.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-9c7a642/mixology-batches-2026.12.08-9c7a642.jar",
-        "sha256": "4b3a781fa6f27fdce29174b13f425451cd4968f05bfeeaa07ea651cdd670c882",
-        "size": 187995
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-e8faa15/mixology-batches-2026.12.08-e8faa15.jar",
+        "sha256": "9e1374889714ce455f5b5743467d5c299159cfb133f2d896bae5208d3afb778b",
+        "size": 185785
       }
     },
     {
