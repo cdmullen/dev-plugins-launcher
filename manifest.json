@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-08T16:23:59Z",
+  "updated": "2026-12-08T17:29:08Z",
   "launcher": {
     "build": "2026.12.08-d73096b",
     "commit": "d73096b60dcfd5ebf7aaa966c26ab57127f85c93",
@@ -37,17 +37,25 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.08-530652f",
-      "commit": "530652f37cef1de654971333f37a2374a33591f4",
-      "sharedAt": "2026-12-08T16:00:15Z",
-      "notes": "First shared build.",
+      "build": "2026.12.08-bb0623e",
+      "commit": "bb0623ed036b0e675697445b02c3f1cfdd3d8092",
+      "sharedAt": "2026-12-08T17:29:01Z",
+      "notes": "Performance report: the earlier tiles, charts and table are back under the new header, and a Show averages button on every chart toggles the 5-run average line.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.08-530652f/gauntlet-helper-2026.12.08-530652f.jar",
-        "sha256": "843cbcfada095262307be067f80b8a2ccadbc63132d8540be517c68e4dd3f41d",
-        "size": 1093809
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.08-bb0623e/gauntlet-helper-2026.12.08-bb0623e.jar",
+        "sha256": "697acaa89ffdbcf8e0d9210ec84aa44495215cf86b873649e3b76c77bc50dbd5",
+        "size": 1089893
+      },
+      "previous": {
+        "build": "2026.12.08-530652f",
+        "jar": {
+          "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.08-530652f/gauntlet-helper-2026.12.08-530652f.jar",
+          "sha256": "843cbcfada095262307be067f80b8a2ccadbc63132d8540be517c68e4dd3f41d",
+          "size": 1093809
+        }
       }
     },
     {
