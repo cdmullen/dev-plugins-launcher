@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T22:40:08Z",
+  "updated": "2026-12-09T22:45:19Z",
   "launcher": {
     "build": "2026.12.09-5556214",
     "commit": "5556214a25d37e92323bacfda50d23225d922e6f",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-16f5976",
-      "commit": "16f597696873145d42a55b86807a8f0ba7d1328e",
-      "sharedAt": "2026-12-09T22:40:04Z",
-      "notes": "New three-potion logo; Next shows the first station while the last potion waits in the vessel; no lever letters after mixing; the Digweed mark is the real Digweed in green; the rewards time box keeps one color",
+      "build": "2026.12.09-764ec4e",
+      "commit": "764ec4e5cae09c81cee7a11cc09453b140eaf872",
+      "sharedAt": "2026-12-09T22:45:14Z",
+      "notes": "A clearer sidebar logo: the three potions are bigger and easier to see",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-16f5976/mixology-batches-2026.12.09-16f5976.jar",
-        "sha256": "b4927e0aea6ed98715e3d25edb0f44e73f4eac71357f4a079513ca035ef96b3b",
-        "size": 292875
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-764ec4e/mixology-batches-2026.12.09-764ec4e.jar",
+        "sha256": "b7a894c80a146e10fb510b4b5bd28e8a56728f2da3eb5b17d43e8b5d02e2b78b",
+        "size": 292981
       }
     },
     {
