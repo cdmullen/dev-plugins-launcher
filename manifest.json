@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T22:59:37Z",
+  "updated": "2026-12-09T23:03:14Z",
   "launcher": {
     "build": "2026.12.09-ef37277",
     "commit": "ef372771342bd9f26ec466ee686c2eef62611f0a",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-764ec4e",
-      "commit": "764ec4e5cae09c81cee7a11cc09453b140eaf872",
-      "sharedAt": "2026-12-09T22:45:14Z",
-      "notes": "A clearer sidebar logo: the three potions are bigger and easier to see",
+      "build": "2026.12.09-a798f48",
+      "commit": "a798f483add55a3caa6a23d4bfa598af15f6bd84",
+      "sharedAt": "2026-12-09T23:03:09Z",
+      "notes": "Before you log in, the rewards panel asks you to log in instead of showing empty boxes; after a logout it keeps your last numbers grayed out",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-764ec4e/mixology-batches-2026.12.09-764ec4e.jar",
-        "sha256": "b7a894c80a146e10fb510b4b5bd28e8a56728f2da3eb5b17d43e8b5d02e2b78b",
-        "size": 292981
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-a798f48/mixology-batches-2026.12.09-a798f48.jar",
+        "sha256": "318893fd86e478293a0a5c486493e663bbadd210ed8b23e5b3b8b40bc1a33baf",
+        "size": 295528
       }
     },
     {
