@@ -23,8 +23,10 @@ No RuneLite installed? The launcher offers to download Java first. Installing Ru
 3. Make it runnable once: in the file manager, right-click it, **Properties**, **Permissions**, tick
    **Is executable**, then **OK**. (In a terminal: `chmod +x DevPluginsLauncher-linux-x64`.)
 4. Double-click it. The first time Play is pressed, it offers to download Java (about 45 MB) into its own folder.
-5. To log in with a Jagex account, the client opens Jagex's sign-in page in a web browser, so a browser has to be
-   installed (on a Steam Deck, Firefox or Chrome from the Discover store).
+5. The Jagex account sign-in window needs WebKitGTK, which SteamOS doesn't have. The first time Play is pressed, the
+   launcher offers to install Flathub's GNOME runtime (about 415 MB, once), which has it; only the sign-in window runs
+   in it. Choose **Install**, then click the Jagex account button in the client's sidebar and **Add Jagex Account**.
+   Other Linux systems with `webkit2gtk-4.1` installed skip this.
 
 To start it from Game Mode, add it to Steam in Desktop Mode: Steam, **Games**, **Add a Non-Steam Game to My Library**,
 **Browse**, and pick the file. Desktop Mode is the simpler place to use it; in Game Mode, Steam + X brings up the
