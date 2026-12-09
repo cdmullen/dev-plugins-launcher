@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T23:40:46Z",
+  "updated": "2026-12-09T23:44:45Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-b2f3642",
-      "commit": "b2f36425294587895798ac254440977bd63772fb",
-      "sharedAt": "2026-12-09T23:40:41Z",
-      "notes": "Rewards panel fits without a scroll bar",
+      "build": "2026.12.09-4572841",
+      "commit": "4572841a1d714270e5e7a9b47128af83eb561953",
+      "sharedAt": "2026-12-09T23:44:40Z",
+      "notes": "Done for now no longer makes the rewards panel taller; the same button turns the guards back on",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-b2f3642/mixology-batches-2026.12.09-b2f3642.jar",
-        "sha256": "6309e3c74648a676507652ab2815e0ae2d5c71da7efbcd7571ff120f5a348318",
-        "size": 297959
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-4572841/mixology-batches-2026.12.09-4572841.jar",
+        "sha256": "2247658158a680180ee16137d19c1630e2014783d9ef635d4e872661e946e175",
+        "size": 297821
       }
     },
     {
