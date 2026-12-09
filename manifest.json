@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T00:36:42Z",
+  "updated": "2026-12-09T13:54:56Z",
   "launcher": {
     "build": "2026.12.08-982e20b",
     "commit": "982e20b6791560534e471b6206b2eaf00ef869c5",
@@ -61,17 +61,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.08-f83dd8d",
-      "commit": "f83dd8d634ad43f2128791e029b9b6fa92f6f2fe",
-      "sharedAt": "2026-12-08T22:19:17Z",
-      "notes": "Display settings are split into Mixing, Stations, Inventory, Digweed and Panel and look. Your saved settings are kept.",
+      "build": "2026.12.09-7284921",
+      "commit": "7284921fb4f51ea7394f06f6fe2d5198372176c0",
+      "sharedAt": "2026-12-09T13:54:51Z",
+      "notes": "New Rewards side panel: tick the rewards you want and see the resin, time and XP to get them. Owned rewards are read from your collection log. Batches now aim at the resin you still need, and fewer settings (the best play is picked for you). New defaults: lever letters, potion queue off, next potion on levers off.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.08-f83dd8d/mixology-batches-2026.12.08-f83dd8d.jar",
-        "sha256": "e41cc17fb2d0cc8e6e49b65b1d5add11af127300432ab39afc824bd8ac9f02e7",
-        "size": 185901
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-7284921/mixology-batches-2026.12.09-7284921.jar",
+        "sha256": "7aaa896e73d4ebb7540e448b34ea40dd7ea6e8485c7ce10cfcc643d27c3c2a4d",
+        "size": 280473
       }
     },
     {
