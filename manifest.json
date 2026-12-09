@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T23:17:23Z",
+  "updated": "2026-12-09T23:36:18Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-c6b685a",
-      "commit": "c6b685aedc9e9431e1f116c9b76cef4eae370b8f",
-      "sharedAt": "2026-12-09T23:17:18Z",
-      "notes": "The Rewards panel's log-in message is now centered, with a sharper potion logo",
+      "build": "2026.12.09-3d423d6",
+      "commit": "3d423d624774b661fb8782a7426f1fbc5f04a693",
+      "sharedAt": "2026-12-09T23:36:13Z",
+      "notes": "Shorter rate note under Herblore in the rewards panel",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-c6b685a/mixology-batches-2026.12.09-c6b685a.jar",
-        "sha256": "fafdc7d22bd0620792cdf911d14468ae4f49f1d46336ccff5aa8337382ef9f05",
-        "size": 298109
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-3d423d6/mixology-batches-2026.12.09-3d423d6.jar",
+        "sha256": "42677235e98e636a62f06805309b70afe0bdc708591f8bb77f488be1c37d73fd",
+        "size": 297958
       }
     },
     {
