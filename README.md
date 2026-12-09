@@ -28,9 +28,12 @@ No RuneLite installed? The launcher offers to download Java first. Installing Ru
    in it. Choose **Install**, then click the Jagex account button in the client's sidebar and **Add Jagex Account**.
    Other Linux systems with `webkit2gtk-4.1` installed skip this.
 
+After it has opened once, it's in the app menu under **Games** with its logo, so there's no need to find the file
+again. If you move the file, open it once from its new place and the menu follows it.
+
 To start it from Game Mode, add it to Steam in Desktop Mode: Steam, **Games**, **Add a Non-Steam Game to My Library**,
-**Browse**, and pick the file. Desktop Mode is the simpler place to use it; in Game Mode, Steam + X brings up the
-keyboard for typing.
+tick **Dev Plugins Launcher**, and **Add Selected Programs**. If it isn't in the list, choose **Browse** and pick the
+file. Desktop Mode is the simpler place to use it; in Game Mode, Steam + X brings up the keyboard for typing.
 
 It works for 64-bit Intel and AMD Linux (every Steam Deck); it uses the RuneLite settings of Bolt or of RuneLite from Flathub, whichever was played last.
 
