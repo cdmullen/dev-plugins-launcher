@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T19:47:11Z",
+  "updated": "2026-12-09T20:43:43Z",
   "launcher": {
     "build": "2026.12.09-5556214",
     "commit": "5556214a25d37e92323bacfda50d23225d922e6f",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-7dcbff3",
-      "commit": "7dcbff3ebb8429c0d0815b1be2f43229ea4d2929",
-      "sharedAt": "2026-12-09T17:05:02Z",
-      "notes": "New look for the Rewards panel with resin cards, progress bars and your Herblore level; it opens by itself when you enter the basement. The plugin keeps working while you bank. Idle time no longer slows your times, and the round arrow or Reset starts your rates over. Leaving with potions: right-click Fulfil-order once and left-click hands in the rest, hold Shift to skip the click guards, or press Done for now in the panel. Settings are regrouped.",
+      "build": "2026.12.09-dd1b169",
+      "commit": "dd1b169b39e05d85d347576fbf4019799cec5c55",
+      "sharedAt": "2026-12-09T20:43:38Z",
+      "notes": "Removed the potion queue, next-potion-on-levers and potion counts settings; the Alembic speed-up sound now always plays on time",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-7dcbff3/mixology-batches-2026.12.09-7dcbff3.jar",
-        "sha256": "61718f67b540244bce09665876b197a781c55d6eab8cc332521942480e9fdc93",
-        "size": 295521
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-dd1b169/mixology-batches-2026.12.09-dd1b169.jar",
+        "sha256": "de9066ea5e25a4bdcf0a64a486f303a129dcb3208645ba952c195a57cbb3eb13",
+        "size": 290353
       }
     },
     {
