@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T21:54:16Z",
+  "updated": "2026-12-09T22:40:08Z",
   "launcher": {
     "build": "2026.12.09-5556214",
     "commit": "5556214a25d37e92323bacfda50d23225d922e6f",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-61ad34e",
-      "commit": "61ad34e38d9702c3045ad45624d378cab17cc6d9",
-      "sharedAt": "2026-12-09T21:54:11Z",
-      "notes": "New sidebar logo; the pace and time to your rewards now count whole hand-in cycles over 15 minutes, so they're no longer too slow at first; the Next cue is gray and only shows once the last potion is processing; the Last label, Digweed Later and One belt click per tick are gone",
+      "build": "2026.12.09-16f5976",
+      "commit": "16f597696873145d42a55b86807a8f0ba7d1328e",
+      "sharedAt": "2026-12-09T22:40:04Z",
+      "notes": "New three-potion logo; Next shows the first station while the last potion waits in the vessel; no lever letters after mixing; the Digweed mark is the real Digweed in green; the rewards time box keeps one color",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-61ad34e/mixology-batches-2026.12.09-61ad34e.jar",
-        "sha256": "d47929e8e162811d6d9e642b00b8689fae5919afe4691ae20da80a91fdd48d5a",
-        "size": 290242
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-16f5976/mixology-batches-2026.12.09-16f5976.jar",
+        "sha256": "b4927e0aea6ed98715e3d25edb0f44e73f4eac71357f4a079513ca035ef96b3b",
+        "size": 292875
       }
     },
     {
