@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T21:50:33Z",
+  "updated": "2026-12-09T21:54:16Z",
   "launcher": {
     "build": "2026.12.09-5556214",
     "commit": "5556214a25d37e92323bacfda50d23225d922e6f",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-99c1767",
-      "commit": "99c1767e4516cb0a2939d5b247d0631b3ad5ba03",
-      "sharedAt": "2026-12-09T21:50:25Z",
-      "notes": "The Next cue turns gray and shows only once the last potion is processing; hourly rates count whole hand-in cycles.",
+      "build": "2026.12.09-61ad34e",
+      "commit": "61ad34e38d9702c3045ad45624d378cab17cc6d9",
+      "sharedAt": "2026-12-09T21:54:11Z",
+      "notes": "New sidebar logo; the pace and time to your rewards now count whole hand-in cycles over 15 minutes, so they're no longer too slow at first; the Next cue is gray and only shows once the last potion is processing; the Last label, Digweed Later and One belt click per tick are gone",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-99c1767/mixology-batches-2026.12.09-99c1767.jar",
-        "sha256": "4c2d7f343102c4c44a37545da23fb0d39a62ed0550b19f18f6ccb6db3ddf2c00",
-        "size": 289855
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-61ad34e/mixology-batches-2026.12.09-61ad34e.jar",
+        "sha256": "d47929e8e162811d6d9e642b00b8689fae5919afe4691ae20da80a91fdd48d5a",
+        "size": 290242
       }
     },
     {
