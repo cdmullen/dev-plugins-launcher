@@ -32,7 +32,7 @@ To start it from Game Mode, add it to Steam in Desktop Mode: Steam, **Games**, *
 **Browse**, and pick the file. Desktop Mode is the simpler place to use it; in Game Mode, Steam + X brings up the
 keyboard for typing.
 
-It works for 64-bit Intel and AMD Linux (every Steam Deck); RuneLite installed from Flathub shares its settings with it.
+It works for 64-bit Intel and AMD Linux (every Steam Deck); it uses the RuneLite settings of Bolt or of RuneLite from Flathub, whichever was played last.
 
 ## Good to know
 
