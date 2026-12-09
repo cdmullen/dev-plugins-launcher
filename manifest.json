@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T20:43:43Z",
+  "updated": "2026-12-09T21:50:33Z",
   "launcher": {
     "build": "2026.12.09-5556214",
     "commit": "5556214a25d37e92323bacfda50d23225d922e6f",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-dd1b169",
-      "commit": "dd1b169b39e05d85d347576fbf4019799cec5c55",
-      "sharedAt": "2026-12-09T20:43:38Z",
-      "notes": "Removed the potion queue, next-potion-on-levers and potion counts settings; the Alembic speed-up sound now always plays on time",
+      "build": "2026.12.09-99c1767",
+      "commit": "99c1767e4516cb0a2939d5b247d0631b3ad5ba03",
+      "sharedAt": "2026-12-09T21:50:25Z",
+      "notes": "The Next cue turns gray and shows only once the last potion is processing; hourly rates count whole hand-in cycles.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-dd1b169/mixology-batches-2026.12.09-dd1b169.jar",
-        "sha256": "de9066ea5e25a4bdcf0a64a486f303a129dcb3208645ba952c195a57cbb3eb13",
-        "size": 290353
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-99c1767/mixology-batches-2026.12.09-99c1767.jar",
+        "sha256": "4c2d7f343102c4c44a37545da23fb0d39a62ed0550b19f18f6ccb6db3ddf2c00",
+        "size": 289855
       }
     },
     {
