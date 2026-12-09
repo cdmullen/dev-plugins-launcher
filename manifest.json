@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T23:49:33Z",
+  "updated": "2026-12-09T23:53:18Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-2e90781",
-      "commit": "2e907813d18f2ece70cda5fa820ddf971d9119c9",
-      "sharedAt": "2026-12-09T23:49:28Z",
-      "notes": "The Alembic and Agitator now always turn gray and say Wait while a click wouldn't speed them up; the setting for it is gone.",
+      "build": "2026.12.09-9e384f7",
+      "commit": "9e384f77115979cfc418e0e1cc2f3f14e3e84ace",
+      "sharedAt": "2026-12-09T23:53:14Z",
+      "notes": "A station holding your potion now says Click when clicking speeds it up, and Wait when it wouldn't.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-2e90781/mixology-batches-2026.12.09-2e90781.jar",
-        "sha256": "e9a5097beb25c916e9c56b424230b3f2198d2a8d0833cd39bd915d1bd76d1169",
-        "size": 297726
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-9e384f7/mixology-batches-2026.12.09-9e384f7.jar",
+        "sha256": "71ed4ae838468872f3023a8507683d687cfbd398be1ef7b2080cf7f9815f80be",
+        "size": 297753
       }
     },
     {
