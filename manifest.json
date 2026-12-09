@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-09T13:54:56Z",
+  "updated": "2026-12-09T17:05:08Z",
   "launcher": {
     "build": "2026.12.08-982e20b",
     "commit": "982e20b6791560534e471b6206b2eaf00ef869c5",
@@ -61,17 +61,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.09-7284921",
-      "commit": "7284921fb4f51ea7394f06f6fe2d5198372176c0",
-      "sharedAt": "2026-12-09T13:54:51Z",
-      "notes": "New Rewards side panel: tick the rewards you want and see the resin, time and XP to get them. Owned rewards are read from your collection log. Batches now aim at the resin you still need, and fewer settings (the best play is picked for you). New defaults: lever letters, potion queue off, next potion on levers off.",
+      "build": "2026.12.09-7dcbff3",
+      "commit": "7dcbff3ebb8429c0d0815b1be2f43229ea4d2929",
+      "sharedAt": "2026-12-09T17:05:02Z",
+      "notes": "New look for the Rewards panel with resin cards, progress bars and your Herblore level; it opens by itself when you enter the basement. The plugin keeps working while you bank. Idle time no longer slows your times, and the round arrow or Reset starts your rates over. Leaving with potions: right-click Fulfil-order once and left-click hands in the rest, hold Shift to skip the click guards, or press Done for now in the panel. Settings are regrouped.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-7284921/mixology-batches-2026.12.09-7284921.jar",
-        "sha256": "7aaa896e73d4ebb7540e448b34ea40dd7ea6e8485c7ce10cfcc643d27c3c2a4d",
-        "size": 280473
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.09-7dcbff3/mixology-batches-2026.12.09-7dcbff3.jar",
+        "sha256": "61718f67b540244bce09665876b197a781c55d6eab8cc332521942480e9fdc93",
+        "size": 295521
       }
     },
     {
