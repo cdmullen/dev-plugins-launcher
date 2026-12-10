@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:12:07Z",
+  "updated": "2026-12-10T19:22:09Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-d33873b",
-      "commit": "d33873be189aa2e34792904658cc7f2b71e4ca57",
-      "sharedAt": "2026-12-10T19:11:59Z",
-      "notes": "New tick pies on the door you're picking and the sarcophagus you're opening show when each attempt ends; they learn the timing from your own play, so the first few may be off.",
+      "build": "2026.12.10-a9b47ed",
+      "commit": "a9b47edf67862be23f0faf8fa5031ed4cbe94af7",
+      "sharedAt": "2026-12-10T19:22:03Z",
+      "notes": "Entrances you go into and find no Guardian mummy behind are marked red outside, and a last good entrance that has gone wrong is forgotten.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-d33873b/pyramid-plunder-helper-2026.12.10-d33873b.jar",
-        "sha256": "2288001c9d0ea8791934bff4b9eece8b72798b393326a58943f36457bb375c98",
-        "size": 39690
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-a9b47ed/pyramid-plunder-helper-2026.12.10-a9b47ed.jar",
+        "sha256": "f1d2fe390d67a52c9dff88e458bfce4b10ee4fe7ce9ebcaab8e77ec6a86bf50b",
+        "size": 41038
       }
     }
   ]
