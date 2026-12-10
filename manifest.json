@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T21:01:50Z",
+  "updated": "2026-12-10T21:08:09Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-56e02ed",
-      "commit": "56e02ed44db4b8441f8d4bb4fe478b8c339c3727",
-      "sharedAt": "2026-12-10T20:59:36Z",
-      "notes": "Highlights show the moment you enter room 1, and a room you're leaving through the right door no longer lights up again.",
+      "build": "2026.12.10-f8fd991",
+      "commit": "f8fd991a9c05b6c2f7a8d2cf0a74fde2ad699031",
+      "sharedAt": "2026-12-10T21:08:03Z",
+      "notes": "Tick pies no longer go missing when you click elsewhere or fight a mummy; the right entrance is no longer marked red when getting in is slow; highlights show the moment you enter room 1.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-56e02ed/pyramid-plunder-helper-2026.12.10-56e02ed.jar",
-        "sha256": "4361630d492a74f78e89a0169e455c1ae22f41c605ab8359dce14990d028efb3",
-        "size": 41098
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-f8fd991/pyramid-plunder-helper-2026.12.10-f8fd991.jar",
+        "sha256": "2fbda8df45bd9c550ee20d2077dfb18d8fcf88ba4c0a9327b4bfa0e0af7b421b",
+        "size": 41746
       }
     }
   ]
