@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:27:32Z",
+  "updated": "2026-12-10T19:29:53Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-7662d2c",
-      "commit": "7662d2ca52c8216fe087fcf7e6e1417fe41a5591",
-      "sharedAt": "2026-12-10T19:27:26Z",
-      "notes": "Tick pies now use the game's exact timings (3 ticks for a door, 5 for a sarcophagus lid) and no longer start while you're walking; the speartrap highlight goes the moment you pass it; doors waiting on loot are a darker gray you can see.",
+      "build": "2026.12.10-7816a37",
+      "commit": "7816a371bbc702ac0c00d64e38a247562dbfd886",
+      "sharedAt": "2026-12-10T19:29:47Z",
+      "notes": "Clicking the door or sarcophagus again while its tick pie runs no longer resets the pie.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-7662d2c/pyramid-plunder-helper-2026.12.10-7662d2c.jar",
-        "sha256": "aecb3612310ea762bbd4f519862a5ed00c7e789f02233e7f0fbe0439e512cad4",
-        "size": 39488
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-7816a37/pyramid-plunder-helper-2026.12.10-7816a37.jar",
+        "sha256": "89f0c0330acdf516bd70abed3d157ec5debec0ee7461de43aa75a9162d1a1e6a",
+        "size": 39559
       }
     }
   ]
