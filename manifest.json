@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T18:30:20Z",
+  "updated": "2026-12-10T18:48:37Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-80b25f4",
-      "commit": "80b25f46c66d3278036015852b4a970e794ee60e",
-      "sharedAt": "2026-12-10T18:30:14Z",
-      "notes": "Turning Pyramid Plunder Helper on now turns RuneLite's own Pyramid Plunder plugin off, and the other way round, so they never both draw.",
+      "build": "2026.12.10-33b8826",
+      "commit": "33b8826392a6b293388dec9da35e445bfe6e5164",
+      "sharedAt": "2026-12-10T18:48:30Z",
+      "notes": "New Goal setting (Sceptre by default, tuned to your Thieving level; Thieving XP; or Custom), highlights only for the room you're in, doors gray until the room is looted, only the speartrap to pass, Quick-leave once your last room is done, last good entrance highlighted outside, and dead ends no longer land on the wrong door.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-80b25f4/pyramid-plunder-helper-2026.12.10-80b25f4.jar",
-        "sha256": "d5b87af01e4ca0e1e596f362decd5bf64f487e967ff76ea523fcabed8d2b02ca",
-        "size": 16364
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-33b8826/pyramid-plunder-helper-2026.12.10-33b8826.jar",
+        "sha256": "a15bb6e91ae9847585a47edf18b15783e81923eed747b9bcc30be301577a5622",
+        "size": 29975
       }
     }
   ]
