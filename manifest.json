@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:37:49Z",
+  "updated": "2026-12-10T19:41:49Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-b4095d6",
-      "commit": "b4095d647cf803a5b469bddbf06bd89b8d82bac5",
-      "sharedAt": "2026-12-10T19:37:43Z",
-      "notes": "The door pie appears only once the door is actually being picked, and doors waiting on loot are pale white so they stand out.",
+      "build": "2026.12.10-a91c7df",
+      "commit": "a91c7dff651848e5ed6998f55e7399a33647df43",
+      "sharedAt": "2026-12-10T19:41:43Z",
+      "notes": "The tiles to stand on to disarm the speartrap are now marked red too.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-b4095d6/pyramid-plunder-helper-2026.12.10-b4095d6.jar",
-        "sha256": "b748a6f84c408ef3fe13b4c994f040a0388fd5006284b03bbb60b6be32da7df6",
-        "size": 39837
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-a91c7df/pyramid-plunder-helper-2026.12.10-a91c7df.jar",
+        "sha256": "503632c71ad49c477ecf3b1f992ae677d3e32ebe3ce86249c1234234fb698505",
+        "size": 40914
       }
     }
   ]
