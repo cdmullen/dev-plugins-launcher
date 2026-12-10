@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T18:48:37Z",
+  "updated": "2026-12-10T19:00:14Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-33b8826",
-      "commit": "33b8826392a6b293388dec9da35e445bfe6e5164",
-      "sharedAt": "2026-12-10T18:48:30Z",
-      "notes": "New Goal setting (Sceptre by default, tuned to your Thieving level; Thieving XP; or Custom), highlights only for the room you're in, doors gray until the room is looted, only the speartrap to pass, Quick-leave once your last room is done, last good entrance highlighted outside, and dead ends no longer land on the wrong door.",
+      "build": "2026.12.10-43758ed",
+      "commit": "43758ed6c6f699d3a870635373831e2a7772161a",
+      "sharedAt": "2026-12-10T19:00:06Z",
+      "notes": "Speartraps: only the two nearest the door you came in by are highlighted. Speartraps turn red and sarcophagi orange if you still had the old default colors.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-33b8826/pyramid-plunder-helper-2026.12.10-33b8826.jar",
-        "sha256": "a15bb6e91ae9847585a47edf18b15783e81923eed747b9bcc30be301577a5622",
-        "size": 29975
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-43758ed/pyramid-plunder-helper-2026.12.10-43758ed.jar",
+        "sha256": "61d0929b81590f051259d1876764b9e7a507ef4cfc1cdf18ce805c639c52e65b",
+        "size": 31964
       }
     }
   ]
