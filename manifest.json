@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:41:49Z",
+  "updated": "2026-12-10T20:15:50Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-0df2790",
-      "commit": "0df279087d5517f9f1b0f298c20c16c59b26a1f7",
-      "sharedAt": "2026-12-10T15:16:15Z",
-      "notes": "Rewards panel grays out evenly when logged out, saves one reward at a time with prices from the in-game shop, and can buy a lost reward again; smarter hand-in and refill choices while saving for rewards",
+      "build": "2026.12.10-f560852",
+      "commit": "f5608525d3a603d8a81da3cd354e1c3cd40461bd",
+      "sharedAt": "2026-12-10T20:15:45Z",
+      "notes": "Plays smarter at every Herblore level: when to refill, which orders to wait for and the end-of-goal batches now adjust to your level and the resin you still need, with fewer trips back to the mixer",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.10-0df2790/mixology-batches-2026.12.10-0df2790.jar",
-        "sha256": "84cc0394ab9becff1368a32c4baf95956a71ef481c2163e040a3b6120bd6b9cf",
-        "size": 335641
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.10-f560852/mixology-batches-2026.12.10-f560852.jar",
+        "sha256": "3158b4ca19faabdcd2f5d4bd053c1c05d766d9b07e84b8dd9700659efceb3922",
+        "size": 338308
       }
     },
     {
