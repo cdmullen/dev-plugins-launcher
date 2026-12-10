@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T20:15:50Z",
+  "updated": "2026-12-10T21:01:50Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-a91c7df",
-      "commit": "a91c7dff651848e5ed6998f55e7399a33647df43",
-      "sharedAt": "2026-12-10T19:41:43Z",
-      "notes": "The tiles to stand on to disarm the speartrap are now marked red too.",
+      "build": "2026.12.10-56e02ed",
+      "commit": "56e02ed44db4b8441f8d4bb4fe478b8c339c3727",
+      "sharedAt": "2026-12-10T20:59:36Z",
+      "notes": "Highlights show the moment you enter room 1, and a room you're leaving through the right door no longer lights up again.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-a91c7df/pyramid-plunder-helper-2026.12.10-a91c7df.jar",
-        "sha256": "503632c71ad49c477ecf3b1f992ae677d3e32ebe3ce86249c1234234fb698505",
-        "size": 40914
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-56e02ed/pyramid-plunder-helper-2026.12.10-56e02ed.jar",
+        "sha256": "4361630d492a74f78e89a0169e455c1ae22f41c605ab8359dce14990d028efb3",
+        "size": 41098
       }
     }
   ]
