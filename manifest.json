@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:03:36Z",
+  "updated": "2026-12-10T19:05:17Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-98f08ef",
-      "commit": "98f08efe06506029bc6419ce7fcc66412db43264",
-      "sharedAt": "2026-12-10T19:03:30Z",
-      "notes": "Left-click walks instead of using things you have no reason to click right now (urns you're not looting, looted chests, dead-end doors, doors before the room is looted, the wrong speartraps, exits before you're done); right-click still has them. Doors you've tried are recognized more reliably.",
+      "build": "2026.12.10-0a15702",
+      "commit": "0a157029310898060ee979e6b33ad46a369ac07d",
+      "sharedAt": "2026-12-10T19:05:11Z",
+      "notes": "The speartrap highlight now disappears the moment you pass it.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-98f08ef/pyramid-plunder-helper-2026.12.10-98f08ef.jar",
-        "sha256": "aee0c7110fb016e27c4d02f992664d0c817731c6053acc5639fb1cd3aa4d8d1d",
-        "size": 33341
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-0a15702/pyramid-plunder-helper-2026.12.10-0a15702.jar",
+        "sha256": "169e4e0d5f9d79b5ee25d07cd46aaeaf408cbbd58035f1870e081187ab26214c",
+        "size": 33728
       }
     }
   ]
