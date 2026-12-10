@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:29:53Z",
+  "updated": "2026-12-10T19:35:30Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-7816a37",
-      "commit": "7816a371bbc702ac0c00d64e38a247562dbfd886",
-      "sharedAt": "2026-12-10T19:29:47Z",
-      "notes": "Clicking the door or sarcophagus again while its tick pie runs no longer resets the pie.",
+      "build": "2026.12.10-b03b7e9",
+      "commit": "b03b7e95029d0bedb591b4458dea98568044a15e",
+      "sharedAt": "2026-12-10T19:35:24Z",
+      "notes": "Clicking the next door while one is being picked keeps the current tick pie, and the next door gets its own once its pick starts.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-7816a37/pyramid-plunder-helper-2026.12.10-7816a37.jar",
-        "sha256": "89f0c0330acdf516bd70abed3d157ec5debec0ee7461de43aa75a9162d1a1e6a",
-        "size": 39559
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-b03b7e9/pyramid-plunder-helper-2026.12.10-b03b7e9.jar",
+        "sha256": "c804c6ecb7d040f231af25f51f17442cdf617ee2795ef626207b66836d594f91",
+        "size": 39784
       }
     }
   ]
