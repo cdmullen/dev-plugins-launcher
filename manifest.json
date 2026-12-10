@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T19:00:14Z",
+  "updated": "2026-12-10T19:03:36Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-43758ed",
-      "commit": "43758ed6c6f699d3a870635373831e2a7772161a",
-      "sharedAt": "2026-12-10T19:00:06Z",
-      "notes": "Speartraps: only the two nearest the door you came in by are highlighted. Speartraps turn red and sarcophagi orange if you still had the old default colors.",
+      "build": "2026.12.10-98f08ef",
+      "commit": "98f08efe06506029bc6419ce7fcc66412db43264",
+      "sharedAt": "2026-12-10T19:03:30Z",
+      "notes": "Left-click walks instead of using things you have no reason to click right now (urns you're not looting, looted chests, dead-end doors, doors before the room is looted, the wrong speartraps, exits before you're done); right-click still has them. Doors you've tried are recognized more reliably.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-43758ed/pyramid-plunder-helper-2026.12.10-43758ed.jar",
-        "sha256": "61d0929b81590f051259d1876764b9e7a507ef4cfc1cdf18ce805c639c52e65b",
-        "size": 31964
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-98f08ef/pyramid-plunder-helper-2026.12.10-98f08ef.jar",
+        "sha256": "aee0c7110fb016e27c4d02f992664d0c817731c6053acc5639fb1cd3aa4d8d1d",
+        "size": 33341
       }
     }
   ]
