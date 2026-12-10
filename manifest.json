@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-10T18:18:05Z",
+  "updated": "2026-12-10T18:30:20Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -111,17 +111,17 @@
       "description": "Exact Pyramid Plunder timer, tomb doors you haven't tried, dead ends, and urns, chests and sarcophagi to loot",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-601be41",
-      "commit": "601be41e7101652efb86c87a17c24bea2edd7aa7",
-      "sharedAt": "2026-12-10T18:17:58Z",
-      "notes": "New: Pyramid Plunder Helper. Exact timer, highlights untried tomb doors and marks dead ends, the speartrap, and urns and chests still to loot. Turn off RuneLite's own Pyramid Plunder plugin while using it.",
+      "build": "2026.12.10-80b25f4",
+      "commit": "80b25f46c66d3278036015852b4a970e794ee60e",
+      "sharedAt": "2026-12-10T18:30:14Z",
+      "notes": "Turning Pyramid Plunder Helper on now turns RuneLite's own Pyramid Plunder plugin off, and the other way round, so they never both draw.",
       "classes": [
         "com.pyramidplunderhelper.PyramidPlunderHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-601be41/pyramid-plunder-helper-2026.12.10-601be41.jar",
-        "sha256": "25daf547dd55cb085a04b715b0c6f780922a7152f7a17aeb2933b482b1511727",
-        "size": 16301
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-80b25f4/pyramid-plunder-helper-2026.12.10-80b25f4.jar",
+        "sha256": "d5b87af01e4ca0e1e596f362decd5bf64f487e967ff76ea523fcabed8d2b02ca",
+        "size": 16364
       }
     }
   ]
