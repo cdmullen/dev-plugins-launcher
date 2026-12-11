@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-11T06:26:20Z",
+  "updated": "2026-12-11T07:06:35Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.10-c94ae0e",
-      "commit": "c94ae0ed20489078737d9ed7028745306a2c9dfa",
-      "sharedAt": "2026-12-11T06:26:16Z",
-      "notes": "Mastering Mixology Helper's reward play is retuned at every Herblore level: about as fast to your rewards, with fewer trips back to mix more.",
+      "build": "2026.12.10-bd02177",
+      "commit": "bd0217780c17e2d833495022a51de0a10d3b4ab2",
+      "sharedAt": "2026-12-11T07:06:30Z",
+      "notes": "Picks the batch plan more consistently when two pastes are needed in equal amounts.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.10-c94ae0e/mixology-batches-2026.12.10-c94ae0e.jar",
-        "sha256": "6a081bf3d37411f367ba947dd68e9ff70fac8d8f054c68001a80ed1bcd64fd77",
-        "size": 336497
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.10-bd02177/mixology-batches-2026.12.10-bd02177.jar",
+        "sha256": "9ada0efbe30ac38851fab6278c2be859af0b02eab57d6a3413135ad2c558fc14",
+        "size": 336473
       }
     },
     {
