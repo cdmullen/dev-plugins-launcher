@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-11T16:44:28Z",
+  "updated": "2026-12-11T17:36:39Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -122,6 +122,25 @@
         "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/pyramid-plunder-helper-2026.12.10-f8fd991/pyramid-plunder-helper-2026.12.10-f8fd991.jar",
         "sha256": "2fbda8df45bd9c550ee20d2077dfb18d8fcf88ba4c0a9327b4bfa0e0af7b421b",
         "size": 41746
+      }
+    },
+    {
+      "id": "repot-guard",
+      "name": "Repot Guard",
+      "description": "Keeps left-click from drinking a potion whose effect is still active",
+      "status": "testing",
+      "tickedByDefault": false,
+      "build": "2026.12.11-bd71067",
+      "commit": "bd71067c5e1481e395761c194ed4ae20e71178f3",
+      "sharedAt": "2026-12-11T17:36:31Z",
+      "notes": "New plugin: Repot Guard stops left-click drinking a potion, or crushing smelling salts, while a dose would be wasted, and works out combat potions from your own levels. It turns off No Misclick Repot if you have that on.",
+      "classes": [
+        "com.repotguard.RepotGuardPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.11-bd71067/repot-guard-2026.12.11-bd71067.jar",
+        "sha256": "1a005a71061f2680e107ff0c3dd54360b9812f5dbcd4533c2ece5e5bc8f09356",
+        "size": 27067
       }
     }
   ]
