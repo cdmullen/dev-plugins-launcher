@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-11T15:45:33Z",
+  "updated": "2026-12-11T16:44:28Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -73,17 +73,17 @@
       "description": "Guides full Mastering Mixology batches: what to mix, where to process it, and when to hand in or refill",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.11-225bdc0",
-      "commit": "225bdc09a718e2255870ceb4ccd34ac7103079e4",
-      "sharedAt": "2026-12-11T15:44:56Z",
-      "notes": "Behind-the-scenes tidy-up; nothing changes in normal play.",
+      "build": "2026.12.11-85279c7",
+      "commit": "85279c777d9181806fe9ba14c2086a90fa44b02b",
+      "sharedAt": "2026-12-11T16:43:51Z",
+      "notes": "Behind-the-scenes tidy-up; nothing changes in game.",
       "classes": [
         "com.masteringmixologyhelper.MasteringMixologyHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.11-225bdc0/mixology-batches-2026.12.11-225bdc0.jar",
-        "sha256": "2a5c10b3ba66ffed5d7576e24495e9592ffebdea4123f40e8c14c4773fa015d7",
-        "size": 351192
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/mixology-batches-2026.12.11-85279c7/mixology-batches-2026.12.11-85279c7.jar",
+        "sha256": "e568fe0ac2ca612b6f1b202bb73a5da73d175df9f1252bc028e9c3414895ceeb",
+        "size": 349195
       }
     },
     {
