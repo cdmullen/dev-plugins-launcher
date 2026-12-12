@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-12T18:44:07Z",
+  "updated": "2026-12-12T19:32:51Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.12-632225b",
-      "commit": "632225b1a2b224ef8ff1176a36d904063f5e431b",
-      "sharedAt": "2026-12-12T18:42:51Z",
-      "notes": "Behind-the-scenes cleanup; nothing changes in game.",
+      "build": "2026.12.12-36234c9",
+      "commit": "36234c93f27a7440547f630498400df4a4f2f2a7",
+      "sharedAt": "2026-12-12T19:31:49Z",
+      "notes": "Internal cleanup; nothing changes in game.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.12-632225b/gauntlet-helper-2026.12.12-632225b.jar",
-        "sha256": "989b5a1e4373e3e2a745b78ccdc3b2ea651fd3f817345265ad656f043b385c4a",
-        "size": 1088647
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.12-36234c9/gauntlet-helper-2026.12.12-36234c9.jar",
+        "sha256": "39d65988abe3f9821f6202cc2c426fda47d2bc411a46a3c11acdf4921b088547",
+        "size": 1085949
       }
     },
     {
