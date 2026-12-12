@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-11T19:13:07Z",
+  "updated": "2026-12-12T06:58:19Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.11-2a9f105",
-      "commit": "2a9f105162b8659b0d31ef3d29693750713f728a",
-      "sharedAt": "2026-12-11T19:11:27Z",
-      "notes": "Performance report: the page is neutral gray again and the DPS Taken and Wrong Offensive Prayers charts are back to their red and pink.",
+      "build": "2026.12.11-21e491c",
+      "commit": "21e491c69c2402a62ff0230b3fed3392332c76e0",
+      "sharedAt": "2026-12-12T06:57:06Z",
+      "notes": "The guide does much less work every game tick; nothing it shows has changed.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.11-2a9f105/gauntlet-helper-2026.12.11-2a9f105.jar",
-        "sha256": "40ba59ada1f50997ef6542a6ca5a9d0f6b8956079972a54bdcf0405e3002e4ec",
-        "size": 1089980
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.11-21e491c/gauntlet-helper-2026.12.11-21e491c.jar",
+        "sha256": "b73970a1189b6bc30fbf45ca83c130584931ee507d47ef2a4f959cc6dd39ab94",
+        "size": 1098106
       }
     },
     {
