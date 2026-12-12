@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-12T19:32:51Z",
+  "updated": "2026-12-12T22:15:34Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -141,6 +141,25 @@
         "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.11-bd71067/repot-guard-2026.12.11-bd71067.jar",
         "sha256": "1a005a71061f2680e107ff0c3dd54360b9812f5dbcd4533c2ece5e5bc8f09356",
         "size": 27067
+      }
+    },
+    {
+      "id": "cox-potion-prep",
+      "name": "CoX Potion Prep",
+      "description": "Guides Chambers of Xeric potion prep step by step: what to take, plant, pick, fill, clean, mix and store",
+      "status": "testing",
+      "tickedByDefault": false,
+      "build": "2026.12.12-a5984e2",
+      "commit": "a5984e23abac8e743359b0b71a61b22773210969",
+      "sharedAt": "2026-12-12T22:15:26Z",
+      "notes": "New plugin: guides Chambers of Xeric potion prep step by step, from taking tools to planting, picking, mixing and storing. Not tested in a raid yet, so tell me what looks wrong.",
+      "classes": [
+        "com.coxpotionprep.CoXPotionPrepPlugin"
+      ],
+      "jar": {
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/cox-potion-prep-2026.12.12-a5984e2/cox-potion-prep-2026.12.12-a5984e2.jar",
+        "sha256": "0fb2ab3c85a214bcd5be4b3bb51b7a7c6a2067b73550c17c9ff1967675a97755",
+        "size": 231903
       }
     }
   ]
