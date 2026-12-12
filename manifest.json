@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-12T22:31:25Z",
+  "updated": "2026-12-12T23:04:03Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -149,17 +149,17 @@
       "description": "Guides Chambers of Xeric potion prep step by step: what to take, plant, pick, fill, clean, mix and store",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.12-a691cc7",
-      "commit": "a691cc7488096d888d5caff10252bbbc3cf87f87",
-      "sharedAt": "2026-12-12T22:31:16Z",
-      "notes": "Adds a side panel for planning before the raid, target suggestions from what you drank in past raids, a hotkey to hide everything, a chat summary when prep is done, and a rune check for Humidify.",
+      "build": "2026.12.12-f68e847",
+      "commit": "f68e847ea13e37656246223721111e10502183fa",
+      "sharedAt": "2026-12-12T23:03:55Z",
+      "notes": "Code tidy-up with no new features; drop forecasts and team lines now read 'Xeric's aid 8' like the rest of the panel.",
       "classes": [
         "com.coxpotionprep.CoXPotionPrepPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/cox-potion-prep-2026.12.12-a691cc7/cox-potion-prep-2026.12.12-a691cc7.jar",
-        "sha256": "9a7589b116c6a9f6139d6c756b7e2a262b7a378692d7555b1d6ebc187555b1d6",
-        "size": 260561
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/cox-potion-prep-2026.12.12-f68e847/cox-potion-prep-2026.12.12-f68e847.jar",
+        "sha256": "d5981e5bd645f5932ead11813cbeabe7d2f2395cd9619a3ff8444d0dd7bbd482",
+        "size": 264265
       }
     }
   ]
