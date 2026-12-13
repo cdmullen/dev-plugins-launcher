@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-13T00:29:42Z",
+  "updated": "2026-12-13T16:55:29Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -34,18 +34,18 @@
       "name": "Steady Overheads",
       "description": "Keeps overhead health bars, the prayer bar and your own overheads still while characters animate",
       "status": "testing",
-      "tickedByDefault": true,
-      "build": "2026.12.08-e592c76",
-      "commit": "e592c7631d0a50b6d5aade80079aa3fb25fee837",
-      "sharedAt": "2026-12-08T16:00:14Z",
-      "notes": "First shared build.",
+      "tickedByDefault": false,
+      "build": "2026.12.13-1a40b1d",
+      "commit": "1a40b1dce9efac7f76f2f7b26907027c1a78e268",
+      "sharedAt": "2026-12-13T16:55:21Z",
+      "notes": "Steady HP bars on NPCs now keep boss prayer icons (like Akkha's) still, and Kephri's and Zalcano's shield bar no longer splits from their health bar.",
       "classes": [
         "com.steadyoverheads.SteadyOverheadsPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/steady-overheads-2026.12.08-e592c76/steady-overheads-2026.12.08-e592c76.jar",
-        "sha256": "3d8319f0d1615812d718db1ebe03569df5b5ac697b6b26fcf0ca6a39c7b41429",
-        "size": 69946
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/steady-overheads-2026.12.13-1a40b1d/steady-overheads-2026.12.13-1a40b1d.jar",
+        "sha256": "2c65e39dfeb7d0317b5d8f2d3c710b5b8fb0e3401d194677d38b205b60dd6564",
+        "size": 73054
       }
     },
     {
