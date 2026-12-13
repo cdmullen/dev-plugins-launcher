@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-12T23:04:03Z",
+  "updated": "2026-12-13T00:29:42Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -149,17 +149,17 @@
       "description": "Guides Chambers of Xeric potion prep step by step: what to take, plant, pick, fill, clean, mix and store",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.12-f68e847",
-      "commit": "f68e847ea13e37656246223721111e10502183fa",
-      "sharedAt": "2026-12-12T23:03:55Z",
-      "notes": "Code tidy-up with no new features; drop forecasts and team lines now read 'Xeric's aid 8' like the rest of the panel.",
+      "build": "2026.12.12-1bee727",
+      "commit": "1bee7276472a4086edc7a4eedcd880da213c45e7",
+      "sharedAt": "2026-12-13T00:29:34Z",
+      "notes": "Some settings were renamed behind the scenes: Show steps, Show panel, Show side panel, Highlight step objects, Hide when done and the four Pool targets start at their defaults once.",
       "classes": [
         "com.coxpotionprep.CoXPotionPrepPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/cox-potion-prep-2026.12.12-f68e847/cox-potion-prep-2026.12.12-f68e847.jar",
-        "sha256": "d5981e5bd645f5932ead11813cbeabe7d2f2395cd9619a3ff8444d0dd7bbd482",
-        "size": 264265
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/cox-potion-prep-2026.12.12-1bee727/cox-potion-prep-2026.12.12-1bee727.jar",
+        "sha256": "52e055486d6f39abeabc0b449f1c65f591449c3e9f41fc34a9df1aab14959905",
+        "size": 264231
       }
     }
   ]
