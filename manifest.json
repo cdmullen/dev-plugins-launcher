@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-13T16:55:29Z",
+  "updated": "2026-12-14T15:54:56Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.12-36234c9",
-      "commit": "36234c93f27a7440547f630498400df4a4f2f2a7",
-      "sharedAt": "2026-12-12T19:31:49Z",
-      "notes": "Internal cleanup; nothing changes in game.",
+      "build": "2026.12.14-2840db3",
+      "commit": "2840db36a8c35cf26988a6b5c43feef8a19ad109",
+      "sharedAt": "2026-12-14T15:53:43Z",
+      "notes": "Fewer trips home while you still need resources after the last demi-boss, steadier door highlights, and the guide follows the fishing spot you are using.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.12-36234c9/gauntlet-helper-2026.12.12-36234c9.jar",
-        "sha256": "39d65988abe3f9821f6202cc2c426fda47d2bc411a46a3c11acdf4921b088547",
-        "size": 1085949
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.14-2840db3/gauntlet-helper-2026.12.14-2840db3.jar",
+        "sha256": "8570aab39ace93ea533f3730a3ea04bcd8cf95a0f5de8ac82920bee986fa0c8b",
+        "size": 1088126
       }
     },
     {
