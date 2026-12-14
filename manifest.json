@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-14T19:00:22Z",
+  "updated": "2026-12-14T21:26:56Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -130,17 +130,17 @@
       "description": "Keeps left-click from drinking a potion whose effect is still active",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.11-bd71067",
-      "commit": "bd71067c5e1481e395761c194ed4ae20e71178f3",
-      "sharedAt": "2026-12-11T17:36:31Z",
-      "notes": "New plugin: Repot Guard stops left-click drinking a potion, or crushing smelling salts, while a dose would be wasted, and works out combat potions from your own levels. It turns off No Misclick Repot if you have that on.",
+      "build": "2026.12.14-3d57a01",
+      "commit": "3d57a01f717a7151afade5fe942e99aa237608dc",
+      "sharedAt": "2026-12-14T21:26:52Z",
+      "notes": "Magic potions are no longer blocked forever when Levels lost before repot is set above 4: you can drink again once the boost is gone",
       "classes": [
         "com.repotguard.RepotGuardPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.11-bd71067/repot-guard-2026.12.11-bd71067.jar",
-        "sha256": "1a005a71061f2680e107ff0c3dd54360b9812f5dbcd4533c2ece5e5bc8f09356",
-        "size": 27067
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.14-3d57a01/repot-guard-2026.12.14-3d57a01.jar",
+        "sha256": "e6ced3a075e6d31d0bf38fa7ac6db37763fedb444bac84f35bbd302f688e5ec1",
+        "size": 27112
       }
     },
     {
