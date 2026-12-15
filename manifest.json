@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T22:27:01Z",
+  "updated": "2026-12-15T23:08:23Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.15-cf7845c",
-      "commit": "cf7845c92f355b85d7baa84d317ea28e419bcb12",
-      "sharedAt": "2026-12-15T22:25:41Z",
-      "notes": "A demi-boss drop you had to leave behind (for example when a full bag sent you home) is now gone back for before the guide looks for another demi-boss.",
+      "build": "2026.12.15-ff9d946",
+      "commit": "ff9d946d8b531141b003bf4e9256f074f3457432",
+      "sharedAt": "2026-12-15T23:07:04Z",
+      "notes": "A spare empty vial no longer sends you to fill it when your filled vials already cover the potions left.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-cf7845c/gauntlet-helper-2026.12.15-cf7845c.jar",
-        "sha256": "9787cfb57b9731a17603aba165fa2de5ea2c025d4f797c43a35e986cdb120a50",
-        "size": 1093284
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-ff9d946/gauntlet-helper-2026.12.15-ff9d946.jar",
+        "sha256": "95767d021050f462195f4d26e5adbfdd35e92c98d218d6ba2ac259145e82668d",
+        "size": 1093309
       }
     },
     {
