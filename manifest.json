@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T21:37:24Z",
+  "updated": "2026-12-15T21:59:58Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.15-15db2c1",
-      "commit": "15db2c13942dd71ec239d6380749bd82e45bea62",
-      "sharedAt": "2026-12-15T21:36:04Z",
-      "notes": "At low time with the T2 or T3 armor goal, the guide no longer keeps asking you to drop fish at the range and pick them back up.",
+      "build": "2026.12.15-b496dab",
+      "commit": "b496dabece4c72a7880ac23060a09c39045b2390",
+      "sharedAt": "2026-12-15T21:58:45Z",
+      "notes": "Bow + halberd no longer asks you to pick up a crystal orb, and fish left at home stop being highlighted once Corrupted paddlefish cover your food.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-15db2c1/gauntlet-helper-2026.12.15-15db2c1.jar",
-        "sha256": "f1cc5013585a060493c255ada1cb238cd0566402d19df40bd73ce22dd5e5f561",
-        "size": 1092574
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-b496dab/gauntlet-helper-2026.12.15-b496dab.jar",
+        "sha256": "f019036944b48a2e29b61d8f552b9c795aa191d21291facd2ead87c2ca1e1730",
+        "size": 1092523
       }
     },
     {
