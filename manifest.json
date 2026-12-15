@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-14T21:45:18Z",
+  "updated": "2026-12-15T04:55:15Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.14-8bd7829",
-      "commit": "8bd782985fde03bf99421980619a8166c4986bf6",
-      "sharedAt": "2026-12-14T21:44:04Z",
-      "notes": "Near the end of the first loop the guide heads home to craft instead of switching between fishing and home at the doorway, and grinding dust no longer uses the shards you need for a weapon whose demi drop you hold.",
+      "build": "2026.12.14-7bd8334",
+      "commit": "7bd8334f49218af1211ed1fdc3ff1a5c8302cf56",
+      "sharedAt": "2026-12-15T04:53:59Z",
+      "notes": "The sceptre drop cue now shows as soon as a fishing spot or node in your room covers what you still need, instead of after the last catch.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.14-8bd7829/gauntlet-helper-2026.12.14-8bd7829.jar",
-        "sha256": "9ffc46bceeda8c4836f9047b92d70cc7415afcdeabff2cdefb66383470651c74",
-        "size": 1092503
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.14-7bd8334/gauntlet-helper-2026.12.14-7bd8334.jar",
+        "sha256": "47d9b9e1e093b01b31d23f3ae99a80c60bb1c2e4ca49020a5670e506677363be",
+        "size": 1092420
       }
     },
     {
