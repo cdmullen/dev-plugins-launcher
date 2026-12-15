@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T22:10:34Z",
+  "updated": "2026-12-15T22:27:01Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.15-b8f279d",
-      "commit": "b8f279dd46455ff4c3c81169dc7b63d462819eff",
-      "sharedAt": "2026-12-15T22:09:15Z",
-      "notes": "Raising the Paddlefish setting during a run now asks for the extra fish, even after the old target was reached.",
+      "build": "2026.12.15-cf7845c",
+      "commit": "cf7845c92f355b85d7baa84d317ea28e419bcb12",
+      "sharedAt": "2026-12-15T22:25:41Z",
+      "notes": "A demi-boss drop you had to leave behind (for example when a full bag sent you home) is now gone back for before the guide looks for another demi-boss.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-b8f279d/gauntlet-helper-2026.12.15-b8f279d.jar",
-        "sha256": "ae463b4146a938ec390d455aa26e5c6a10d090044034c1c06bcd049464d13082",
-        "size": 1092585
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-cf7845c/gauntlet-helper-2026.12.15-cf7845c.jar",
+        "sha256": "9787cfb57b9731a17603aba165fa2de5ea2c025d4f797c43a35e986cdb120a50",
+        "size": 1093284
       }
     },
     {
