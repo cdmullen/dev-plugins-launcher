@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T23:08:23Z",
+  "updated": "2026-12-15T23:19:07Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.15-ff9d946",
-      "commit": "ff9d946d8b531141b003bf4e9256f074f3457432",
-      "sharedAt": "2026-12-15T23:07:04Z",
-      "notes": "A spare empty vial no longer sends you to fill it when your filled vials already cover the potions left.",
+      "build": "2026.12.15-836e504",
+      "commit": "836e5046dd1df08fc8becf008470badece040215",
+      "sharedAt": "2026-12-15T23:17:57Z",
+      "notes": "After logging out inside the Gauntlet, the Gauntlet Timer no longer shows the old time when you log back in.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-ff9d946/gauntlet-helper-2026.12.15-ff9d946.jar",
-        "sha256": "95767d021050f462195f4d26e5adbfdd35e92c98d218d6ba2ac259145e82668d",
-        "size": 1093309
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-836e504/gauntlet-helper-2026.12.15-836e504.jar",
+        "sha256": "897f77c3ad60140c12fb0223fd8886d67f9899b9f9559843970a7aafc1f081d7",
+        "size": 1093390
       }
     },
     {
