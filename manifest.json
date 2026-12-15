@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T04:55:15Z",
+  "updated": "2026-12-15T18:40:27Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -130,17 +130,17 @@
       "description": "Keeps left-click from drinking a potion whose effect is still active",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.14-3d57a01",
-      "commit": "3d57a01f717a7151afade5fe942e99aa237608dc",
-      "sharedAt": "2026-12-14T21:26:52Z",
-      "notes": "Magic potions are no longer blocked forever when Levels lost before repot is set above 4: you can drink again once the boost is gone",
+      "build": "2026.12.15-4ff3ed0",
+      "commit": "4ff3ed0067dcc5bb2bb559468ccac882d5ae9732",
+      "sharedAt": "2026-12-15T18:40:23Z",
+      "notes": "Levels lost before repot is now three settings, one each for melee, ranging and magic potions; your old value carries over to all three",
       "classes": [
         "com.repotguard.RepotGuardPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.14-3d57a01/repot-guard-2026.12.14-3d57a01.jar",
-        "sha256": "e6ced3a075e6d31d0bf38fa7ac6db37763fedb444bac84f35bbd302f688e5ec1",
-        "size": 27112
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/repot-guard-2026.12.15-4ff3ed0/repot-guard-2026.12.15-4ff3ed0.jar",
+        "sha256": "d8eb2a23101912016fb98c6cabd10f14f9e42f465a0a01e50235ac1c422d3b13",
+        "size": 28733
       }
     },
     {
