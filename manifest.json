@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-15T23:19:07Z",
+  "updated": "2026-12-16T08:53:01Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.15-836e504",
-      "commit": "836e5046dd1df08fc8becf008470badece040215",
-      "sharedAt": "2026-12-15T23:17:57Z",
-      "notes": "After logging out inside the Gauntlet, the Gauntlet Timer no longer shows the old time when you log back in.",
+      "build": "2026.12.16-c638667",
+      "commit": "c63866706beb6ea7577f6e8edb50e2b519df09ba",
+      "sharedAt": "2026-12-16T08:51:38Z",
+      "notes": "Home visit: the range now asks you to drop enough fish up front for all your crafts, so no second trip back to drop one more; Equip shows instead of Fill vials when armor is blocking the next craft.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.15-836e504/gauntlet-helper-2026.12.15-836e504.jar",
-        "sha256": "897f77c3ad60140c12fb0223fd8886d67f9899b9f9559843970a7aafc1f081d7",
-        "size": 1093390
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.16-c638667/gauntlet-helper-2026.12.16-c638667.jar",
+        "sha256": "c9a3df8cb198b80394d467a700fdc64f8ac3d620ddf6de2f154a9072119e3602",
+        "size": 1093983
       }
     },
     {
