@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Dev Plugins Launcher",
-  "updated": "2026-12-16T08:53:01Z",
+  "updated": "2026-12-16T16:24:53Z",
   "launcher": {
     "build": "2026.12.09-3203151",
     "commit": "3203151570fda3707f95acace040b1548ca5a7af",
@@ -54,17 +54,17 @@
       "description": "Corrupted and regular Gauntlet prep guide: resource targets, routes and crafting cues",
       "status": "testing",
       "tickedByDefault": false,
-      "build": "2026.12.16-c638667",
-      "commit": "c63866706beb6ea7577f6e8edb50e2b519df09ba",
-      "sharedAt": "2026-12-16T08:51:38Z",
-      "notes": "Home visit: the range now asks you to drop enough fish up front for all your crafts, so no second trip back to drop one more; Equip shows instead of Fill vials when armor is blocking the next craft.",
+      "build": "2026.12.16-d2aa86d",
+      "commit": "d2aa86d3d2db236296c8af49ceb0db426e8b2212",
+      "sharedAt": "2026-12-16T16:23:36Z",
+      "notes": "After the demi-bosses, when fish and a material are both short, the guide now lights an unopened room on the way to the rooms around Hunllef instead of a long walk through lit rooms, and sends you to Hunllef once nothing more can be gathered in time.",
       "classes": [
         "com.gauntlethelper.GauntletHelperPlugin"
       ],
       "jar": {
-        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.16-c638667/gauntlet-helper-2026.12.16-c638667.jar",
-        "sha256": "c9a3df8cb198b80394d467a700fdc64f8ac3d620ddf6de2f154a9072119e3602",
-        "size": 1093983
+        "url": "https://github.com/cdmullen/dev-plugins-launcher/releases/download/gauntlet-helper-2026.12.16-d2aa86d/gauntlet-helper-2026.12.16-d2aa86d.jar",
+        "sha256": "7e968f285ea96244d5d4db791a05b4c6903ea014d3cd9c37b5103d4292955cb8",
+        "size": 1094861
       }
     },
     {
